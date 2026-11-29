@@ -6,14 +6,15 @@
 #include <string>
 #include <vector>
 
-enum class Suit { Clubs, Diamonds, Hearts, Spades };
+enum class Suit { Clubs, Diamonds, Hearts, Spades }; 
+// enum basically makes a numbered ('indexed') list of user defined items
 
 struct Card {
     int  rank;   // 0 = Jester, 1 = Ace, 2-10, 11 = J, 12 = Q, 13 = K
-    Suit suit;
+    Suit suit;   // a suit element in the enum class Suit will be assigned
 
-    bool isRoyal() const { return rank >= 11 && rank <= 13; }
-    std::string toString() const;
+    bool isRoyal() const { return rank >= 11 && rank <= 13; } //test if royal
+    std::string cardString() const; // prints string representation of card 
 };
 
 class Pile {
