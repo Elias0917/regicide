@@ -1,4 +1,5 @@
 #include "rules.hpp"
+#include <vector>
 
 // Shuffle one rank of royals and push them onto the castle
 static void pushRoyals(GameState &g, int rank) {
@@ -25,6 +26,7 @@ void setupGame(GameState &g, int numPlayers) {
 	g.tavern	= Pile{}; // standard cards
 	g.discard 	= Pile{}; // used cards 
 	g.castle 	= Pile{}; // royal cards 
+	g.hands		= std::vector<Pile>{}; // player hands 
 
 // Non-royals go to the tavern deck
 // NOTE: this just builds all the value cards and puts them into tavern directly

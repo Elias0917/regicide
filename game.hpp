@@ -11,4 +11,11 @@ struct GameState {
     std::mt19937 rng{std::random_device{}()};   // seeded once, used for all shuffles
     // Add later: std::vector<Pile> hands, Enemy enemy, Pile damagePile,
     //            int currentPlayer, int jestersLeft
+
+    // Player Hand
+    std::vector<Pile> hands;
+    Enemy enemy;
+    Pile damagePile;
+    int currentPlayer;
+    
 };
