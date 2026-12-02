@@ -1,0 +1,3 @@
+/home/yungchillionaire_917/regicide/build/CMakeFiles/regicide.dir
+/home/yungchillionaire_917/regicide/build/CMakeFiles/edit_cache.dir
+/home/yungchillionaire_917/regicide/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/regicide.dir/link.d CMakeFiles/regicide.dir/src/main.cpp.o -o regicide
